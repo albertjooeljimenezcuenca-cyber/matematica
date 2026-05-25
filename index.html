@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahorro Progresivo con Fibonacci</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Matemáticas que resuelven problemas</h1>
+        <h2>Desafío: Fibonacci y Números Primos en la vida real</h2>
+        <p><strong>Estudiante / Grupo:</strong> [Tu Nombre o Nombre del Grupo]</p>
+    </header>
+
+    <main>
+        <section class="info">
+            <h3>Contexto del Problema Real</h3>
+            <p>Muchas personas tienen dificultades para empezar a ahorrar porque intentan guardar grandes sumas de dinero de golpe. El "Ahorro Progresivo con Fibonacci" propone iniciar con montos muy pequeños (Bs. 1) e ir incrementando el ahorro mes a mes siguiendo la secuencia matemática. Esto ayuda a generar el hábito del ahorro de forma gradual y motivadora.</p>
+        </section>
+
+        <section class="info">
+            <h3>Explicación del Algoritmo</h3>
+            <p>La serie de Fibonacci comienza con 0 y 1. Cada número siguiente es la suma de los dos anteriores (0, 1, 1, 2, 3, 5, 8...). El programa utiliza un ciclo para calcular el valor que corresponde ahorrar cada mes y va sumando esos valores para darte el total acumulado.</p>
+        </section>
+
+        <section class="formulario-contenedor">
+            <h3>Calculadora de Ahorro</h3>
+            <form id="formularioAhorro" onsubmit="return false;">
+                <label for="meses">¿Cuántos meses deseas simular?</label>
+                <input type="number" id="meses" min="1" max="30" placeholder="Ej. 6" required>
+                <button type="button" onclick="calcularAhorro()">Calcular Plan de Ahorro</button>
+            </form>
+        </section>
+
+        <section id="resultado" class="resultado-oculto"></section>
+
+        <section class="info">
+            <h3>Conclusión</h3>
+            <p>Las matemáticas no son solo teoría; herramientas como la sucesión de Fibonacci nos permiten planificar metas financieras reales, adaptando el esfuerzo económico de manera progresiva a lo largo del tiempo.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Enlaces del Proyecto:</p>
+        <p>
+            <a href="https://github.com/[TuUsuario]/[TuRepositorio]" target="_blank">Código en GitHub</a> | 
+            <a href="https://[TuUsuario].github.io/[TuRepositorio]/" target="_blank">Sitio Web Publicado</a>
+        </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
